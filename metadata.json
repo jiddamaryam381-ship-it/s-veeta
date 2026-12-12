@@ -1,0 +1,6 @@
+{
+  "name": "S Veeta Cars",
+  "description": "Luxury & foreign-used automotive dealership in Katsina, Nigeria. We buy, sell, and swap inspected vehicles across Northern Nigeria and nationwide.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
